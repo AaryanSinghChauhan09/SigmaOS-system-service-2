@@ -1,6 +1,6 @@
 # SigmaOS-system-service-2
 
-SigmaOS sigmaos-system-service-2 component
+System service 2 component for SigmaOS.
 
 ## Overview
 

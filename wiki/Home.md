@@ -4,7 +4,7 @@ System service 2 component for SigmaOS.
 
 ## Overview
 
-`SigmaOS-system-service-2` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-system-service-2` — service lifecycle operations. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 

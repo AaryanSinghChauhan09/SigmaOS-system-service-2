@@ -1,6 +1,6 @@
 # SigmaOS-system-service-2
 
-- **Description:** System service 2 component for SigmaOS
+- **Description:** service lifecycle operations
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~347 non-empty LOC
